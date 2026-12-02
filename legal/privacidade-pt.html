@@ -12,14 +12,15 @@ nav { font-size: .9rem; color: var(--muted); margin-bottom: 24px; }
 nav a { margin-right: 12px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin: 12px 0; }
 </style></head><body><main><nav><a href="index.html">Início</a><a href="eula-pt.html">Termos de uso (EULA)</a><a href="privacidade-pt.html">Privacidade</a><a href="eula-en.html">English</a></nav><h1>Windowed Realms — Política de Privacidade</h1>
-<p>Última atualização: 1º de dezembro de 2026</p>
+<p>Última atualização: 2 de dezembro de 2026</p>
 <p>Esta política explica quais dados pessoais o jogo <strong>Windowed Realms</strong> ("Jogo") usa, para quê e quais são os seus direitos, nos termos da Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
 <p><strong>Controlador:</strong> Tiny Loom Studio — tinyloomstudio@gmail.com</p>
 <h2>1. Resumo</h2>
 <ul>
-<li>O Jogo não tem servidor próprio nem anúncios. Ele envia estatísticas anônimas de uso para o GameAnalytics, que você pode desligar nas Configurações.</li>
+<li>O Jogo não tem servidor de jogo próprio nem anúncios. Ele envia estatísticas anônimas de uso para o GameAnalytics, que você pode desligar nas Configurações.</li>
 <li>Não pedimos seu e-mail, endereço, documento ou dados de pagamento. Compras e pagamentos acontecem na Steam, pela Valve.</li>
 <li>As funções online usam a Steam. Os reports de bug e sugestão vão para um Formulário do Google, só quando você envia.</li>
+<li>Num report, você pode marcar a opção de mandar junto o seu jogo salvo e os registros técnicos. Sem a opção marcada, eles não saem do seu computador. Com ela, ficam guardados por até 30 dias e servem só para recuperar o seu save ou corrigir o erro.</li>
 </ul>
 <h2>2. Dados que o Jogo usa</h2>
 <p><strong>Pela Steam (Valve):</strong>
@@ -32,16 +33,22 @@ nav a { margin-right: 12px; }
 - O nome que você digitar (opcional), o tipo (bug ou sugestão) e a mensagem.
 - Informações técnicas: versão do Jogo, idioma, sistema operacional, data e hora do envio e, se a sessão anterior do Jogo fechou de repente, um resumo dela (etapa do Jogo, memória usada e a última linha de erro do registro técnico).
 - Esses dados vão para um Formulário do Google e ficam numa planilha que só o estúdio acessa. Enquanto o envio não acontece, o report fica guardado no seu computador.</p>
+<p><strong>Save e registros junto do report (só se você marcar a opção):</strong>
+- Na janela de report, a caixa "Enviar meu save e os registros" vem desmarcada. Só quando você a marca, a cada report, o Jogo manda junto um arquivo com: o jogo salvo em uso e as cópias de segurança dele, o arquivo da sua conta no Jogo (conquistas, molduras e títulos) e os registros técnicos (os logs do Jogo, o registro das gravações e os avisos de travamento dos últimos 7 dias), além da versão do Jogo, do idioma e do sistema operacional.
+- Os registros técnicos podem mostrar o caminho das pastas do Jogo no seu computador, que às vezes traz o nome do seu usuário do Windows.
+- O arquivo vai para um armazenamento do estúdio na Cloudflare (R2), recebe um código que aparece no report e é apagado automaticamente em até 30 dias. Só o estúdio acessa. Enquanto o envio não acontece, o arquivo fica guardado no seu computador.</p>
 <p><strong>Estatísticas anônimas de uso (GameAnalytics):</strong>
 - Um identificador aleatório criado pelo próprio Jogo, sem ligação com seu nome, e-mail ou conta Steam.
 - Quando o Jogo abre e fecha e quanto tempo fica aberto; a primeira vez que você faz cada ação do começo do jogo (por exemplo, construir, treinar uma unidade ou mandar uma expedição), cada janela aberta pela primeira vez e as salas da expedição alcançadas; em que parte você estava ao fechar.
+- Estatísticas do andamento do jogo, como o resultado das expedições e a economia (recursos, ouro e itens ganhos e gastos), também sem identificar você.
 - Erros e quedas do Jogo, versão, idioma, sistema operacional e dados técnicos do computador (como modelo e memória).
 - Você pode desligar o envio a qualquer momento em Configurações.</p>
-<p><strong>No seu computador:</strong> jogos salvos, configurações e registros técnicos (logs) ficam só no seu computador e não são enviados para nós.</p>
+<p><strong>No seu computador:</strong> jogos salvos, configurações e registros técnicos (logs) ficam no seu computador e só são enviados para nós se você marcar a opção do save num report (acima).</p>
 <h2>3. Para que usamos e com qual base legal</h2>
 <ul>
 <li><strong>Funções online</strong> (ranking, PvP, conquistas, aparências): para cumprir o que o Jogo oferece a você (execução de contrato, art. 7º, V, da LGPD).</li>
 <li><strong>Reports:</strong> para corrigir erros e melhorar o Jogo, com base no seu envio voluntário (consentimento, art. 7º, I) e no nosso legítimo interesse em manter o Jogo funcionando (art. 7º, IX).</li>
+<li><strong>Save e registros anexados a um report:</strong> só para recuperar o seu jogo salvo e investigar o erro relatado, com base no seu consentimento ao marcar a opção (art. 7º, I).</li>
 <li><strong>Estatísticas anônimas de uso:</strong> para entender em que ponto os jogadores param ou têm problemas e melhorar o Jogo (legítimo interesse, art. 7º, IX). Você pode se opor desligando o envio nas Configurações.</li>
 <li><strong>Proteção do ranking:</strong> para identificar e remover resultados obtidos com trapaça (legítimo interesse).</li>
 </ul>
@@ -51,12 +58,14 @@ nav a { margin-right: 12px; }
 <li><strong>Valve (Steam):</strong> opera as funções online e trata seus dados também pela política de privacidade da própria Valve.</li>
 <li><strong>Google (Formulários e Planilhas):</strong> recebe e guarda os reports.</li>
 <li><strong>GameAnalytics:</strong> recebe e guarda as estatísticas anônimas de uso e mostra a nós só os totais (quantos jogadores fizeram cada passo).</li>
+<li><strong>Cloudflare (Workers e R2):</strong> recebe e guarda, por até 30 dias, o save e os registros que você anexar a um report.</li>
 </ul>
 <p>Esses serviços podem guardar dados fora do Brasil, como nos Estados Unidos. A transferência internacional acontece para que o Jogo funcione e é feita por empresas com cláusulas e garantias de proteção de dados (art. 33 da LGPD).</p>
 <h2>5. Por quanto tempo</h2>
 <ul>
 <li><strong>Ranking e conquistas:</strong> enquanto existirem na Steam. Placares de versões antigas podem ser apagados.</li>
 <li><strong>Reports:</strong> até 24 meses depois do envio, ou menos se não forem mais necessários.</li>
+<li><strong>Save e registros anexados a um report:</strong> apagados automaticamente em até 30 dias depois do envio.</li>
 <li><strong>Estatísticas de uso:</strong> pelo prazo de guarda do GameAnalytics, nunca mais que 24 meses.</li>
 <li><strong>Dados no seu computador:</strong> até você apagar.</li>
 </ul>
@@ -65,9 +74,9 @@ nav a { margin-right: 12px; }
 <p>No próprio Jogo você também pode ocultar o seu grupo no ranking ou ocultar-se do ranking. Dados da sua conta Steam são administrados pela Valve, nas configurações de privacidade da Steam.</p>
 <p>Se não ficar satisfeito, você pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
 <h2>7. Crianças e adolescentes</h2>
-<p>O Jogo não é dirigido a crianças e não coleta dados além dos descritos aqui. As estatísticas de uso não identificam o jogador. A conta Steam segue a idade mínima da Valve. Pais ou responsáveis podem pedir a exclusão de um report enviado por um menor pelo e-mail acima.</p>
+<p>O Jogo não é dirigido a crianças e não coleta dados além dos descritos aqui. As estatísticas de uso não identificam o jogador. A conta Steam segue a idade mínima da Valve. Pais ou responsáveis podem pedir a exclusão de um report (e do save enviado com ele) feito por um menor pelo e-mail acima.</p>
 <h2>8. Segurança</h2>
-<p>Usamos as proteções dos serviços acima e restringimos o acesso aos reports ao estúdio. Nenhum sistema é totalmente seguro. Se houver um incidente que possa trazer risco a você, avisaremos conforme a LGPD.</p>
+<p>Usamos as proteções dos serviços acima e restringimos o acesso aos reports e aos saves enviados ao estúdio. Nenhum sistema é totalmente seguro. Se houver um incidente que possa trazer risco a você, avisaremos conforme a LGPD.</p>
 <h2>9. Mudanças nesta política</h2>
 <p>Podemos atualizar esta política. A versão nova fica publicada neste endereço, com a data no topo.</p>
 <h2>10. Contato</h2>
